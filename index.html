@@ -2,39 +2,118 @@
 <html lang="zh-Hant">
 <head>
   <meta charset="UTF-8">
-  <title>星光</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>星光｜文青詩頁</title>
+
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
-      background-color: #fff8e7;
-      color: #4a4a6a;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      background:
+        linear-gradient(rgba(247, 243, 234, 0.9), rgba(247, 243, 234, 0.9)),
+        #e8e0d0;
+
+      color: #4f4a42;
+      font-family:
+        "Noto Serif TC",
+        "思源宋體",
+        "Songti TC",
+        serif;
+    }
+
+    .poem {
+      width: min(90%, 620px);
+      padding: 70px 55px;
+      background: rgba(255, 253, 247, 0.85);
+      border: 1px solid #d8d0c2;
+      box-shadow: 0 12px 35px rgba(80, 70, 55, 0.08);
       text-align: center;
-      font-family: "Microsoft JhengHei", sans-serif;
-      padding: 40px;
+      position: relative;
+    }
+
+    .poem::before {
+      content: "✦";
+      display: block;
+      margin-bottom: 22px;
+      color: #a68b6a;
+      font-size: 18px;
     }
 
     h1 {
-      color: #f4a261;
+      margin: 0 0 12px;
+      font-size: 32px;
+      font-weight: 400;
+      letter-spacing: 0.25em;
+      color: #5d554b;
     }
 
-    p {
-      color: #5c6bc0;
-      line-height: 2;
-      font-size: 20px;
+    .subtitle {
+      margin-bottom: 42px;
+      color: #9a8f81;
+      font-size: 13px;
+      letter-spacing: 0.3em;
     }
 
-    .star {
-      color: #ffd166;
+    .content {
+      font-size: 19px;
+      line-height: 2.4;
+      letter-spacing: 0.12em;
+    }
+
+    .highlight {
+      color: #9b8061;
+    }
+
+    .line {
+      display: block;
+    }
+
+    .footer {
+      margin-top: 45px;
+      font-size: 12px;
+      color: #b1a89c;
+      letter-spacing: 0.2em;
+    }
+
+    @media (max-width: 600px) {
+      .poem {
+        padding: 55px 30px;
+      }
+
+      h1 {
+        font-size: 27px;
+      }
+
+      .content {
+        font-size: 17px;
+      }
     }
   </style>
 </head>
-<body>
-  <h1>✨ 星光 ✨</h1>
 
-  <p>
-    夜風吹過窗前，<br>
-    <span class="star">星光</span>落在指尖。<br>
-    我把小小的夢，<br>
-    藏進明天的<span class="star">晴天</span>。
-  </p>
+<body>
+
+  <main class="poem">
+    <h1>星光</h1>
+    <div class="subtitle">一首寫給夜晚的詩</div>
+
+    <div class="content">
+      <span class="line">夜風吹過窗前，</span>
+      <span class="line"><span class="highlight">星光</span>落在指尖。</span>
+      <span class="line">我把小小的夢，</span>
+      <span class="line">藏進明天的<span class="highlight">晴天</span>。</span>
+    </div>
+
+    <div class="footer">— 靜靜地，等待黎明 —</div>
+  </main>
+
 </body>
 </html>
